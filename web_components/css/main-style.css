@@ -1,0 +1,1311 @@
+@charset "utf-8";
+@import url(https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,500&family=Roboto&display=swap);
+.book-now-btn,
+.book-now-btn-pandav-retreat, .book-now-btn-pandav-residency, .book-now-btn-pandav-greens, .book-now-btn-pandav-inn, .book-now-btn-lehar-sa, .book-now-btn-gourissa-resort,
+.box .box-content .name,
+.btns-1,
+.main-btn,
+.main-btn:hover,
+.nav-tabs .nav-link,
+.rooms-includes,
+.section-title span,
+.sidepanel a {
+    text-transform: uppercase;
+    text-transform: uppercase
+}
+
+spacer,
+spacer:before {
+    margin: 0 5px;
+    display: inline
+}
+
+.npm,
+.ul-list,
+body,
+ul.inline-list {
+    padding: 0
+}
+
+.npm,
+body,
+ul {
+    margin: 0
+}
+
+.back-to-top,
+body,
+p {
+    font-weight: 400
+}
+
+.banner .owl-nav,
+.box-icons .hover-icon {
+    position: absolute;
+    right: 0;
+    bottom: 0
+}
+
+.awards .item .img-a,
+.box,
+.package-box {
+    overflow: hidden
+}
+
+.list-items,
+ul,
+ul.inline-list li {
+    list-style-type: none
+}
+
+body {
+    background: #fff;
+    position: relative;
+    font-size: 16px;
+    color: #000;
+    line-height: 24px;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden !important;
+    font-family: Roboto, sans-serif
+}
+
+a,
+a:active,
+a:hover,
+a:link {
+    text-decoration: none !important;
+    -webkit-transition: .3s;
+    transition: .3s;
+    outline: 0 !important
+}
+
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'EB Garamond', serif;
+    -webkit-transition: color .5s;
+    -moz-transition: color .5s;
+    -ms-transition: color .5s;
+    -o-transition: color .5s;
+    transition: color .5s;
+    outline: 0;
+    font-weight: 400;
+    color: inherit
+}
+
+.form-control1,
+button,
+button:focus {
+    outline: 0 !important
+}
+
+p {
+    margin-bottom: 20px;
+    margin-top: 0
+}
+
+spacer:before {
+    content: "\2044"
+}
+
+.white-text {
+    color: #fff !important
+}
+
+ul {
+    padding-left: 0
+}
+
+button {
+    border: 0 !important;
+    border: none !important;
+    box-shadow: none !important
+}
+
+.black-text {
+    color: #010101
+}
+
+.golden-text,
+.sidepanel a:hover,
+footer h6,
+ul.inline-list li:before {
+    color: #d0a737
+}
+
+.green-text {
+    color: #134c49
+}
+
+.p70 {
+    padding: 70px 0
+}
+
+.navbar-toggler {
+    color: transparent
+}
+
+.container-fluid1 {
+    padding-left: 45px;
+    padding-right: 45px
+}
+
+.text-left {
+    text-align: left
+}
+
+.text-right {
+    text-align: right
+}
+
+.box,
+.box-icons,
+.btns-1,
+.footer-icon,
+.package-box .package-link .package-link-pandav-retreat .package-link-pandav-residency .package-link-pandav-greens .package-link-pandav-inn .package-link-lehar-sa .package-link-gourissa-resort,
+.socials a .fa,
+.text-center {
+    text-align: center
+}
+
+.ml-auto,
+.mx-auto {
+    margin-left: auto !important
+}
+
+
+
+
+.back-to-top {
+    background-color: #ac8c66 !important;
+    color: #fff !important;
+    border-color: #ac8c66 !important;
+    padding: 10px 11px;
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    width: 38px;
+    position: fixed;
+    height: 38px;
+    bottom: 35px;
+    z-index: 999;
+    right: 15px
+}
+
+.copyright,
+.green-bg,
+footer {
+    background: #134c49
+}
+
+.copyright,
+.copyright a,
+footer,
+footer a {
+    color: #dfdfdf
+}
+
+.box-icons,
+.package-box {
+    position: relative;
+    z-index: 1
+}
+
+.copyright {
+    font-size: 14px
+}
+
+.copyright .row {
+    border-top: 1px solid rgba(255, 255, 255, .24);
+    padding: 15px 0
+}
+
+footer {
+    padding: 25px 0;
+    font-size: 15px
+}
+
+.copyright a {
+    padding: 0 3px
+}
+
+footer a:hover {
+    color: #ff9b6b
+}
+
+.socials {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: inline-flex;
+    list-style: none;
+    margin: 0 8px;
+    padding: 0;
+    float: left
+}
+
+.socials li {
+    border: 0;
+    margin: 0 10px 0 0;
+    outline: 0;
+    display: inline-block
+}
+
+.footer-icon,
+.socials a .fa {
+    background: 0 0;
+    margin-right: 0;
+    -webkit-transition: .5s;
+    transition: .5s;
+    color: #fff;
+    width: 35px;
+    height: 35px;
+    font-size: 14px;
+    border-radius: 50%;
+    padding: 10px;
+    border: 1px solid #dfdfdf
+}
+
+.footer-icon:hover,
+.socials a:hover .fa {
+    color: #fff;
+    background: #cea637;
+    border-color: #cea637
+}
+
+.links-footer li {
+    margin-bottom: 5px;
+    line-height: 20px;
+    list-style: none
+}
+
+.box-icons:hover .title,
+.breadcrumb a,
+.links-footer li a,
+.openbtn,
+.openbtn:hover,
+.package-box a {
+    color: #fff
+}
+
+footer h6 {
+    font-size: 20px;
+    font-style: italic
+}
+
+.light-bg {
+    background: #f8f8f8
+}
+
+.section-title span {
+    font-size: 14px;
+    padding-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: 3px
+}
+
+.section-title h1,
+.section-title h2 {
+    font-size: 70px;
+    line-height: 1.125;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+    color: #134c49;
+    letter-spacing: 0
+}
+
+.box-icons {
+    background: #fff;
+    padding: 10px;
+    -webkit-box-shadow: 0 14px 24px 0 rgba(184, 184, 184, .1);
+    box-shadow: 0 14px 24px 0 rgba(184, 184, 184, .1);
+    display: block;
+    color: #134c49
+}
+
+#events-section,
+#madhai-bg-section,
+.logo-watermark,
+.logo-watermark1,
+.logo-watermark2 {
+    background-repeat: no-repeat
+}
+
+.box-icons i {
+    font-family: Flaticon;
+    font-style: normal;
+    font-size: 75px;
+    -webkit-transition: .3s ease-out;
+    transition: .3s ease-out
+}
+
+.box-icons h4,
+.rooms-includes {
+    font-family: Roboto, sans-serif
+}
+
+.book-now-btn:hover,
+.box-icons:hover,
+.book-now-btn-pandav-retreat:hover, .book-now-btn-pandav-residency:hover, .book-now-btn-pandav-greens:hover, .book-now-btn-pandav-inn:hover, .book-now-btn-lehar-sa:hover, .book-now-btn-gourissa-resort:hover {
+    background: #134c49;
+    color: #fff
+}
+
+.box-icons .hover-icon {
+    color: #fff;
+    font-size: 75px;
+    z-index: -1;
+    opacity: 0;
+    visibility: hidden
+}
+
+.box-icons:hover .hover-icon {
+    visibility: visible;
+    opacity: .1
+}
+
+.box-icons .title {
+    font-size: 12px;
+    color: #777;
+    padding-top: 10px;
+    display: block
+}
+
+.main-btn,
+.main-btn:hover,
+.site-button,
+.site-button-secondry:hover {
+    display: inline-block;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer
+}
+
+.box-icons h4 {
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin-top: 15px
+}
+
+.awards .item .img-a img {
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: cover;
+    -ms-transition: .3s;
+    -o-transition: .3s;
+    -moz-transition: .3s;
+    -webkit-transition: .3s;
+    transition: .3s
+}
+
+.awards .item:hover img {
+    transform: scale(1.1)
+}
+
+.awards .owl-nav {
+    position: absolute;
+    top: -50px;
+    right: 0
+}
+
+.awards .owl-nav button.owl-next,
+.awards .owl-nav button.owl-prev,
+.banner .owl-nav button.owl-next,
+.banner .owl-nav button.owl-prev,
+.gallery .owl-nav button.owl-next,
+.gallery .owl-nav button.owl-prev {
+    padding: 3px 10px !important;
+    margin: 1px;
+    border-radius: 0;
+    color: #fff;
+    background: #d0a737
+}
+
+.banner .owl-nav [class*=owl-]:hover,
+.gallery .owl-nav [class*=owl-]:hover {
+    background: #134c49;
+    color: #fff;
+    text-decoration: none
+}
+
+.logo-watermark {
+    background-image: url(../images/logo-watermark.webp);
+    background-position: center bottom
+}
+
+.logo-watermark1 {
+    background-image: url(../images/logo-watermark1.webp);
+    background-position: right bottom
+}
+
+.logo-watermark2 {
+    background-image: url(../images/logo-watermark2.webp);
+    background-position: left bottom
+}
+
+.about-box {
+    padding: 45px;
+    background: #fff;
+    position: relative
+}
+
+.box-img {
+    position: relative;
+    top: 50px;
+    margin-bottom: 50px;
+    right: 16.66666667%
+}
+
+.package-box {
+    width: 100%;
+    height: 280px;
+    margin-top: 15px
+}
+
+.package-box::after {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(17, 17, 17, .50196) 0, rgba(17, 17, 17, .25) 44%, rgba(17, 17, 17, 0) 100%);
+    content: ''
+}
+
+#events-section,
+#madhai-bg-section,
+.package-box .package-bg {
+    background-size: cover;
+    background-position: center
+}
+
+.package-content {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+    z-index: 2;
+    right: 30px;
+    color: #fff
+}
+
+.package-box .package-link {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box .package-link-pandav-retreat {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box .package-link-pandav-residency {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box .package-link-pandav-greens {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box .package-link-pandav-inn {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box .package-link-lehar-sa {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box .package-link-gourissa-resort {
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: relative;
+    bottom: 0;
+    z-index: 3;
+    color: #fff !important;
+    font-size: 18px;
+    padding: 5px 15px;
+	    opacity: 1;
+    visibility: visible;
+    background-color: #cea637;
+    color: #f59288;
+	    display: inline-block;
+		margin-top:5px;
+}
+
+.package-box:hover .package-link {
+
+    bottom: 0px
+}
+
+.package-box:hover .package-link-pandav-retreat {
+
+    bottom: 0px
+}
+
+.package-box:hover .package-link-pandav-residency {
+
+    bottom: 0px
+}
+
+.package-box:hover .package-link-pandav-greens {
+
+    bottom: 0px
+}
+
+.package-box:hover .package-link-pandav-inn {
+
+    bottom: 0px
+}
+
+.package-box:hover .package-link-lehar-sa {
+
+    bottom: 0px
+}
+
+.package-box:hover .package-link-gourissa-resort {
+
+    bottom: 0px
+}
+
+.package-link-pandav-retreat:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-link-pandav-residency:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-link-pandav-greens:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-link-pandav-inn:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-link-lehar-sa:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-link-gourissa-resort:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-link:hover {
+    background-color: #134c49;
+    color: #f59288
+}
+
+.package-box .package-bg {
+    width: 100%;
+    height: 100%;
+    -webkit-transition: .4s ease-out;
+    transition: .4s ease-out
+}
+
+.package-box:hover .package-bg {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1)
+}
+
+.main-btn,
+.main-btn:hover {
+    font-weight: 700;
+    padding: 0 48px;
+    font-size: 14px;
+    line-height: 60px;
+    letter-spacing: 2px
+}
+
+.main-btn {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    border-radius: 0;
+    -webkit-transition: .4s ease-out;
+    transition: .4s ease-out;
+    color: #777;
+    border: 2px solid #134c49
+}
+
+.main-btn:hover {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    border-radius: 0;
+    -webkit-transition: .4s ease-out;
+    transition: .4s ease-out;
+    color: #fff;
+    background: #134c49;
+    border: 2px solid #134c49
+}
+
+.box .box-content,
+.box:before,
+.sidepanel {
+    left: 0;
+    transition: .5s
+}
+
+.sidepanel {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    background-color: #000;
+    overflow-x: hidden;
+    padding-top: 60px
+}
+
+#breadcrumb,
+.contact_info,
+.site-button {
+    background-color: #134c49
+}
+
+.sidepanel a {
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 15px;
+    color: #fff;
+    display: block;
+    letter-spacing: 1px;
+    transition: .3s;
+    font-family: 'EB Garamond', serif
+}
+
+.sidepanel .closebtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 36px;
+    margin-left: 50px
+}
+
+.openbtn {
+    font-size: 20px;
+    cursor: pointer;
+    padding: 18px 15px 10px;
+    border: none
+}
+
+.contact_info,
+.contact_info ul li {
+    margin-bottom: 25px
+}
+
+.contact_info {
+    border-radius: 10px;
+    padding: 30px 45px 20px;
+    -webkit-box-shadow: 0 0 30px 0 rgba(0, 0, 0, .05);
+    -moz-box-shadow: 0 0 30px 0 rgba(0, 0, 0, .05);
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, .05);
+    color: #fff
+}
+
+.contact_info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.contact_info ul li i {
+    font-size: 1.25rem
+}
+
+.contact_info ul li h4 {
+    font-size: 1.3125rem
+}
+
+.contact_info ul li small {
+    font-style: oblique;
+    opacity: .8
+}
+
+.form-control1 {
+    border-radius: 0;
+    height: 40px;
+    border: none;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 10px
+}
+
+textarea {
+    height: 100px !important
+}
+
+.site-button,
+.site-button-secondry:hover {
+    color: #fff !important;
+    padding: 12px 30px;
+    font-size: 15px;
+    outline: 0;
+    border: 0 solid transparent;
+    line-height: 1.42857;
+    border-radius: 3px;
+    font-weight: 400
+}
+
+.properties-box {
+    padding: 50px 45px;
+    background-color: #fff;
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-rows: 1fr;
+    grid-template-rows: 1fr;
+    -ms-grid-columns: 40px 1fr;
+    grid-template-columns: 40px 1fr;
+    margin-bottom: 30px;
+    grid-column-gap: 30px
+}
+
+.booking-box ul li,
+.btns-1,
+ul.inline-list li {
+    display: inline-block
+}
+
+#breadcrumb {
+    border-bottom: 1px solid #efefef;
+    border-radius: 0
+}
+
+.breadcrumb {
+    margin-bottom: 0;
+    padding: 10px 0;
+    background-color: transparent;
+    border-radius: 0;
+    font-weight: 400;
+    color: #fff
+}
+
+.box,
+.room-box {
+    position: relative;
+    margin-bottom: 20px
+}
+
+.box .box-content .name,
+.btns-1,
+.nav-tabs .nav-link,
+.rooms-includes {
+    font-weight: 700
+}
+
+.breadcrumb>li+li:before {
+    padding: 0 5px;
+    color: #ccc;
+    content: "/\00a0"
+}
+
+.breadcrumb a:hover {
+    color: #c3a263
+}
+
+.box:after,
+.box:before {
+    content: "";
+    height: 100%;
+    top: 0
+}
+
+.list-items:before,
+ul.inline-list li:before {
+    content: "\f52d";
+    font-family: "Font Awesome 6 Free";
+    position: absolute;
+    left: 0;
+    font-weight: 900
+}
+
+.box .box-content,
+.box:after,
+.box:before {
+    position: absolute;
+    width: 100%
+}
+
+.box:before {
+    background-color: rgba(0, 0, 0, .9);
+    opacity: 0
+}
+
+.box:hover:before {
+    opacity: 1
+}
+
+.box {
+    color: #fff;
+    padding: 2px;
+    background: #fff
+}
+
+.box img {
+    width: 100%;
+    height: auto
+}
+
+.box .box-content {
+    bottom: -100%
+}
+
+.box:hover .box-content {
+    bottom: 40%
+}
+
+.box .box-content .name {
+    font-size: 22px;
+    margin: 0 0 10px;
+    display: block;
+    letter-spacing: 1px
+}
+
+.box .box-content .post {
+    display: block;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 600
+}
+
+.icon-c {
+    background: #d0a737;
+    width: 50px;
+    height: 50px;
+    padding: 17px 0;
+    border-radius: 50%;
+    color: #fff
+}
+
+#events-section {
+    background-image: url(../images/events-bg.webp)
+}
+
+.texture-bg {
+    background-image: url(../images/texture.webp)
+}
+
+.rooms-title,
+.rooms-title-2 {
+    color: #d1a93b;
+    font-size: 25px
+}
+
+.rooms-includes {
+    font-size: 18px;
+    color: #134c49
+}
+
+.room-box {
+    padding: 30px;
+    background: #fff;
+    color: #000
+}
+.activities-box {
+    padding: 30px;
+    background: #fff;
+    color: #000;
+    min-height: 780px;
+}
+
+
+
+.list-items:before {
+    color: #134c49
+}
+
+.list-items {
+    position: relative;
+    padding: 5px 5px 5px 35px;
+	color:#000;
+}
+.accordion-body {
+    padding: 1rem 1.25rem;
+    color: #000;
+}
+
+
+
+ul.inline-list li {
+    position: relative;
+    padding: 5px 25px;
+    color: #fff;
+    margin-bottom: 5px
+}
+
+.nav-pills .nav-link {
+    background: #134c49;
+    border: 0;
+    border-radius: 0;
+    color: #fff;
+    margin: 1px
+}
+
+.btns-1,
+.btns-1:hover {
+    border: 2px solid #caa12d
+}
+
+.testimonials .item,
+.testimonials1 .item {
+    background: #fff;
+    padding: 20px;
+    min-height: 270px;
+    -webkit-box-shadow: 0 14px 24px 0 rgba(184, 184, 184, .1);
+    box-shadow: 0 14px 24px 0 rgba(184, 184, 184, .1);
+    text-align: left;
+    display: block;
+    color: #134c49;
+    position: relative;
+    z-index: 1
+}
+
+.testimonials .item h5,
+.testimonials1 .item h5 {
+    color: #134c49;
+    font-style: italic
+}
+
+.booking-box {
+    box-shadow: 1px 4px 13px #ccc;
+    padding: 30px 25px
+}
+
+.btns-1 {
+    white-space: nowrap;
+    vertical-align: middle;
+    padding: 5px 15px;
+    font-size: 14px;
+    line-height: 25px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    color: #fff;
+    background: #caa12d
+}
+
+.btns-1:hover {
+    color: #fff;
+    background: #134c49
+}
+
+.booking-box ul li img {
+    float: left;
+    padding-right: 10px
+}
+
+.border-b {
+    border-left: 1px solid #efefef
+}
+
+.nav-tabs .nav-link {
+    color: #000;
+    margin: 0 2px -1px;
+    letter-spacing: 1px;
+    border-radius: 0;
+    background: #cca959;
+    border: 1px solid transparent
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+    color: #fff;
+    background-color: #134c49;
+    border-color: #dee2e6 #dee2e6 #fff
+}
+
+.tab-content {
+    padding: 25px;
+    margin-top: 40px;
+    background: #fff;
+    box-shadow: 0 0 10px 9px rgb(0 0 0 / 7%)
+}
+
+#madhai-bg-section {
+    background-image: url(../images/madhai-bg.webp);
+    padding-top: 80px;
+    padding-bottom: 80px
+}
+
+.whatsapp-wrap {
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    height: 45px;
+    width: 45px;
+    cursor: pointer;
+    display: block;
+    border-radius: 50px;
+    z-index: 2
+}
+
+.accordion-button:not(.collapsed) {
+    color: #fff;
+    background-color: #134c49;
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .125);
+    font-size: 20px
+}
+
+.accordion-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 1rem 1.25rem;
+    font-size: 20px;
+    color: #fff;
+    text-align: left;
+    background-color: #134c49;
+    border: 0;
+    border-radius: 0;
+    overflow-anchor: none;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out, border-radius .15s
+}
+
+.accordion-item {
+    background-color: #fff0;
+    border: 0
+}
+
+.form-bg {
+    position: absolute;
+    top: -250px;
+    background: #fff;
+    border-radius: 0;
+    padding: 30px;
+    -webkit-box-shadow: 0 0 30px 0 rgba(0, 0, 0, .05);
+    -moz-box-shadow: 0 0 30px 0 rgba(0, 0, 0, .05);
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, .05)
+}
+
+.p-relative {
+    position: relative
+}
+
+.text-black {
+    color: #000
+}
+
+
+
+#faq h3{
+	font-size:20px;
+}
+
+.mrgntop20{
+	margin-top:20px;
+}
+
+
+
+
+
+
+@media (max-width:767px) {
+    .box-img,
+    .form-bg {
+        position: relative;
+        top: 0
+    }
+    .text-justify,
+    .text-right {
+        text-align: left
+    }
+    .copyright,
+    .copyright .text-justify,
+    .copyright .text-right,
+    footer .text-right {
+        text-align: center !important
+    }
+    spacer:before {
+        display: none
+    }
+    spacer {
+        margin: 1px 0;
+        padding: 0;
+        display: block
+    }
+    .p70 {
+        padding: 40px 0
+    }
+    .container-fluid1 {
+        padding-left: 30px;
+        padding-right: 30px
+    }
+    .section-title h1,
+    .section-title h2 {
+        font-size: 35px
+    }
+    .box-img {
+        margin-bottom: 0;
+        right: 0
+    }
+    footer h6 {
+        margin-top: 15px
+    }
+    .box-icons {
+        margin-bottom: 15px
+    }
+    .book-now-btn, .book-now-btn-pandav-retreat, .book-now-btn-pandav-residency, .book-now-btn-pandav-greens, .book-now-btn-pandav-inn, .book-now-btn-lehar-sa, .book-now-btn-gourissa-resort {
+        background: #d0a737;
+        border-radius: 0;
+        color: #fff;
+        display: inline-block;
+        font-size: 1rem;
+        padding: 2px 10px;
+        position: fixed;
+        right: 0;
+        text-align: center;
+        text-decoration: none;
+        text-transform: uppercase;
+        -moz-transform: rotate(-90deg);
+        -ms-transform: rotate(-90deg);
+        -o-transform: rotate(-90deg);
+        -webkit-transform: rotate(-90deg);
+        transform-origin: bottom right;
+        top: 120px;
+        z-index: 9999
+    }
+}
+
+html body {
+    min-width: 100%;
+    min-height: 100%;
+    -webkit-background-size: auto auto;
+    -moz-background-size: auto auto;
+    -o-background-size: auto auto;
+    background-size: auto auto
+}
+
+.book-now-btn, .book-now-btn-pandav-retreat, .book-now-btn-pandav-residency, .book-now-btn-pandav-greens, .book-now-btn-pandav-inn, .book-now-btn-lehar-sa, .book-now-btn-gourissa-resort {
+    background: #d0a737;
+    border-radius: 0;
+    color: #fff;
+    display: inline-block;
+    font-size: 1rem;
+    position: fixed;
+    right: 0;
+    text-align: center;
+    text-decoration: none;
+    -moz-transform: rotate(-90deg);
+    -ms-transform: rotate(-90deg);
+    -o-transform: rotate(-90deg);
+    -webkit-transform: rotate(-90deg);
+    transform-origin: bottom right;
+        padding: 7px 20px;
+    top: 120px;
+    z-index: 9999
+}
+
+
+.safari-btn {
+    background: #d0a737;
+    border-radius: 0;
+    color: #fff;
+    display: inline-block;
+    font-size: 1rem;
+    position: fixed;
+    right: 0;
+    text-align: center;
+    text-decoration: none;
+    -moz-transform: rotate(-90deg);
+    -ms-transform: rotate(-90deg);
+    -o-transform: rotate(-90deg);
+    -webkit-transform: rotate(-90deg);
+    transform-origin: bottom right;
+        padding: 7px 20px;
+    top: 280px;
+    z-index: 9999
+}
+
+.safari-btn:hover {
+	    background: #134c49;
+		color:#fff;
+}
+
+
+.activities-box-2 {
+    padding: 30px;
+    background: #fff;
+    color: #000;
+}
